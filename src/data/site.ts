@@ -77,7 +77,7 @@ export const experiments: Experiment[] = [
     href: "/apps/glasshole",
     cta: "Details",
     appStoreUrl:
-      "https://apps.apple.com/us/app/glasshole-ai-for-google-glass/id6784266697",
+      "https://apps.apple.com/us/app/id6784266697",
     appStoreLabel: "App Store",
     icon: "/assets/apps/glasshole.png",
     iconAlt: "Glasshole AI app icon",

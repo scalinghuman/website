@@ -59,7 +59,7 @@ const app = appsBySlug.glasshole;
     <ProjectNavigation links={[
       { label: "Recording & data", href: "#recording" },
       { label: "Processing options", href: "#processing" },
-      { label: "Glass setup", href: "#wearable" },
+      { label: "Companion setup", href: "#wearable" },
       { label: "Support", href: "/support.html" },
     ]} />
 
@@ -95,52 +95,14 @@ const app = appsBySlug.glasshole;
       is sent to that provider.
     </p>
 
-    <h2 id="wearable">Optional Wearable Companion (Google Glass XE)</h2>
-    <p>
-      The optional Google Glass XE companion lets you start sessions from Glass
-      and view returned results on the prism. The companion connects to the
-      iPhone app over local Wi-Fi or iPhone Personal Hotspot.
-    </p>
-    <p>
-      <strong>Requires:</strong> Google Glass XE, ADB on a computer, and an
-      iPhone Personal Hotspot. Connect Glass to the iPhone hotspot before
-      opening Glasshole AI.
-    </p>
-
-    <h3>Install the optional companion</h3>
-    <ol>
-      <li>
-        Download the companion APK from the button below (or from the
-        <a
-          href="https://github.com/scalinghuman/experiments/releases/tag/glass-companions-v1.0.0"
-          rel="noopener noreferrer">GitHub release</a
-        >).
-      </li>
-      <li>
-        Follow the
-        <a href={companionApps.glasshole.guideUrl} rel="noopener noreferrer"
-          >Google Glass XE installation guide on GitHub</a
-        >
-        for ADB install, USB debugging, and hotspot setup.
-      </li>
-      <li>Open this iPhone app and confirm the connection indicator.</li>
-      <li>
-        On Glass, open the <strong>fact check</strong> command and
-        <strong>tap</strong> the touchpad to launch, then tap again to
-        start/stop listening.
-      </li>
-    </ol>
-    <p>
-      <strong>Do not rely on saying “Ok Glass.”</strong> Use the touchpad tap
-      on the <strong>fact check</strong> Glass command.
-    </p>
-    <p class="page-header__actions">
-      <a class="btn btn--secondary" href={companionApps.glasshole.apkUrl}>
-        Download Google Glass companion (APK)
-      </a>
-      <a href={companionApps.glasshole.guideUrl} rel="noopener noreferrer">
-        Installation guide on GitHub
-      </a>
+    <h2 id="wearable">Optional companion</h2>
+    <p>Tap the microphone on iPhone to start. A compatible companion can request a session, stop it and display the result. Get everyone’s consent before recording.</p>
+    <p>Use a trusted private network. The experimental local connection is unencrypted.
+      The legacy Android package requires a compatible wearable runtime.</p>
+    <p class="links-row">
+      <a href={companionApps.glasshole.guideUrl}>Compatibility and setup</a>
+      <a href={companionApps.glasshole.apkUrl}>Companion APK</a>
+      <a href="https://github.com/scalinghuman/experiments/releases/tag/glass-companions-v1.0.0">Release notes</a>
     </p>
 
     <h2>Notes</h2>
